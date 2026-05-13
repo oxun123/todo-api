@@ -1,0 +1,4 @@
+ALTER TABLE todos
+    ADD COLUMN user_id UUID NOT NULL DEFAULT 'b662cd0f-f9d8-42a6-86db-fd0e566e6352';
+ALTER TABLE todos
+    ADD CONSTRAINT fk_todos_user FOREIGN KEY (user_id) REFERENCES users (id) ON DELETE CASCADE;

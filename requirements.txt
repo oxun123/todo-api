@@ -1,0 +1,14 @@
+go get -u github.com/gin-gonic/gin
+go get -u github.com/jackc/pgx/v5/pgxpool
+go get -u github.com/golang-jwt/jwt/v5
+go get -u golang.org/x/crypto/bcrypt
+go get -u github.com/joho/godotenv
+go install github.com/air-verse/air@latest
+go get -u "github.com/golang-migrate/migrate/v4"
+
+# commands
+go mod init "todo-api"
+air init
+
+# migration
+migrate create -ext sql -dir migrations -seq create_todo_table

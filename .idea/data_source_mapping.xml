@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/migrations/000001_create_todo_table.down.sql" value="d55cedf1-2a7b-4408-aa4c-169ac351c2d3" />
+    <file url="file://$PROJECT_DIR$/migrations/000001_create_todo_table.up.sql" value="d55cedf1-2a7b-4408-aa4c-169ac351c2d3" />
+    <file url="file://$PROJECT_DIR$/migrations/000002_create_user_table.down.sql" value="d55cedf1-2a7b-4408-aa4c-169ac351c2d3" />
+    <file url="file://$PROJECT_DIR$/migrations/000002_create_user_table.up.sql" value="d55cedf1-2a7b-4408-aa4c-169ac351c2d3" />
+    <file url="file://$PROJECT_DIR$/migrations/000003_alter_todo_user_id.down.sql" value="d55cedf1-2a7b-4408-aa4c-169ac351c2d3" />
+    <file url="file://$PROJECT_DIR$/migrations/000003_alter_todo_user_id.up.sql" value="d55cedf1-2a7b-4408-aa4c-169ac351c2d3" />
+  </component>
+</project>

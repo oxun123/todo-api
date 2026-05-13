@@ -1,0 +1,8 @@
+### Test 1
+http://localhost:3000
+
+> {%
+    client.test("Request executed successfully", function() {
+        client.assert(response.status === 200, "Expected 200 OK");
+    })
+%}
